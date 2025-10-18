@@ -10,7 +10,7 @@ This project features a responsive-adaptive markup with a desktop-first approach
 - BEM
   
 ### 🔗 Link to view
-[DEMO LINK](https://k-shestakov.github.io/kate-vr-landing/)
+[DEMO LINK](https://s-kostiantyn.github.io/kate-vr-landing/)
 
 ### 🎨 Link to mockup
 [MOCKUP](https://www.figma.com/design/Blpg4iapsI7fRqJeSp6DvK/KatVR-_FE-students)
